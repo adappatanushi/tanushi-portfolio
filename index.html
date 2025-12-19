@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanushi M. Adappa | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+html{scroll-behavior:smooth;}
+
+/* ===== BACKGROUND THEME ===== */
+body{
+  background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+  color:#f1f5f9;
+  line-height:1.7;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(15,32,39,0.85);
+  backdrop-filter:blur(12px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  list-style:none;
+  gap:30px;
+  padding:16px 0;
+}
+
+nav a{
+  color:#f1f5f9;
+  text-decoration:none;
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:#38bdf8;
+  transition:0.3s;
+}
+nav a:hover::after{width:100%;}
+
+/* ===== HERO ===== */
+header{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(135deg,#020617,#1e293b);
+}
+
+.profile-pic{
+  width:190px;
+  height:190px;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:top;
+  border:4px solid #38bdf8;
+  box-shadow:0 0 35px rgba(56,189,248,0.5);
+  margin-bottom:25px;
+}
+
+header h1{
+  font-size:3.1rem;
+  font-weight:700;
+}
+header h1 span{color:#38bdf8;}
+
+header p{
+  margin-top:10px;
+  font-size:1.2rem;
+  opacity:0.9;
+}
+
+/* ===== SECTIONS ===== */
+section{
+  padding:100px 12%;
+}
+
+h2{
+  font-size:2.4rem;
+  margin-bottom:28px;
+  color:#38bdf8;
+}
+
+.card{
+  background:rgba(2,6,23,0.85);
+  padding:30px;
+  border-radius:18px;
+  margin-bottom:30px;
+  border:1px solid rgba(56,189,248,0.2);
+  transition:0.35s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 50px rgba(56,189,248,0.25);
+}
+
+/* ===== SKILLS ===== */
+.skills span{
+  display:inline-block;
+  padding:12px 22px;
+  margin:8px;
+  border-radius:30px;
+  background:rgba(56,189,248,0.12);
+  border:1px solid rgba(56,189,248,0.4);
+  font-size:0.95rem;
+  transition:0.3s;
+}
+
+.skills span:hover{
+  background:#38bdf8;
+  color:#020617;
+  transform:scale(1.08);
+}
+
+/* ===== LINKS & FOOTER ===== */
+a{color:#38bdf8;text-decoration:none;}
+
+footer{
+  text-align:center;
+  padding:35px;
+  background:#020617;
+  font-size:0.9rem;
+  opacity:0.85;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  header h1{font-size:2.2rem;}
+  section{padding:90px 8%;}
+  .profile-pic{width:150px;height:150px;}
+  nav ul{gap:18px;}
+}
+</style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div>
+      <img src="profile.jpg" alt="Tanushi M. Adappa" class="profile-pic" />
+      <h1>Hi, I'm <span>Tanushi M. Adappa</span></h1>
+      <p>BCA Student | Full Stack Developer</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am currently pursuing a Bachelor of Computer Applications (BCA) at DR NSAM First Grade College, Nitte (2023–2026).
+        I have a strong interest in full stack development and enjoy building real-world web applications using modern technologies.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+      <span>Node.js</span><span>SQL</span><span>phpMyAdmin</span>
+      <span>Git & GitHub</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Community Based Study Resources</h3>
+      <p>
+        A full stack web application developed in my final semester using React, Node.js, SQL, and phpMyAdmin.
+        The platform helps students access and share community-based study resources efficiently.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Full Stack Internship Project</h3>
+      <p>
+        Developed during my internship at Impression Services, using React, Node.js, SQL, and phpMyAdmin.
+        Focused on practical implementation of frontend-backend integration.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Intern – Impression Services</h3>
+      <p>
+        Duration: 1 Month<br>
+        Worked on a full stack project, gaining hands-on experience in web application development,
+        database management, and teamwork.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p>
+        <strong>BCA (2023 – 2026)</strong><br>
+        DR NSAM First Grade College, Nitte<br>
+        <strong>5th Semester CGPA:</strong> 9.28
+      </p>
+    </div>
+    <div class="card">
+      <p>
+        <strong>12th – Science</strong><br>
+        Chinmaya Vidyalaya, Tarapur, Boisar<br>
+        Percentage: 80%
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:tanushiadappa2@gmail.com">tanushiadappa2@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/tanushi-adappa" target="_blank">linkedin.com/in/tanushi-adappa</a></p>
+      <p>GitHub: <a href="https://github.com/adappatanushi" target="_blank">github.com/adappatanushi</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Tanushi M. Adappa </p>
+  </footer>
+
+</body>
+</html>
